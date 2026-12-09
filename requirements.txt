@@ -1,0 +1,7 @@
+# Databricks serverless already has pyspark, pandas and numpy. The notebooks install these with %pip:
+statsmodels
+scikit-learn
+matplotlib
+# For the local test run on fake data (tests/run_local.py), also:
+# pyspark==3.5.3
+# pyarrow
