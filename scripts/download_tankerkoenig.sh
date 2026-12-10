@@ -1,34 +1,63 @@
 #!/usr/bin/env bash
-# Step 3: download the Tankerkoenig prices and stations for 2023 - 2025.
+# Step 3: download the Tankerkoenig prices and stations for 2023 - 2025, one file per day.
 #
-# The full repository has every day since 2014 and is far too big to clone completely.
-# So we use a "sparse checkout": git only downloads the folders we ask for.
+# The full git repository is about 25 GB (over 100 GB unpacked, every day since 2014), so instead of cloning it
+# we download only the files we need through Tankerkoenig's direct file links, and gzip them right away
+# (about 4-5x smaller on disk, and Spark reads .csv.gz directly).
 #
-# Before running:
-#   1. You need the clone URL and access token from the Tankerkoenig registration email.
-#   2. export TK_REPO_URL="<clone URL from the email>"
+# Before running, put your personal login from the Tankerkoenig email in two environment variables.
+# They are personal: never write them into a file in this repo.
+#   export TK_USER="<Benutzername from the email>"
+#   read -s TK_PASS && export TK_PASS        # paste the password, press Enter (nothing is shown)
 #
-# Run from the project folder:   bash scripts/download_tankerkoenig.sh
+# Run from the project folder:
+#   bash scripts/download_tankerkoenig.sh 2024 05     # one month (test first!)
+#   bash scripts/download_tankerkoenig.sh all         # 2023 - 2025, takes a few hours, can be restarted
 set -euo pipefail
 
-: "${TK_REPO_URL:?Please set TK_REPO_URL to the clone URL from the Tankerkoenig email}"
-YEARS="2023 2024 2025"
+: "${TK_USER:?Please export TK_USER (see the top of this script)}"
+: "${TK_PASS:?Please export TK_PASS (see the top of this script)}"
 
-mkdir -p data
-cd data
+BASE="https://data.tankerkoenig.de/tankerkoenig-organization/tankerkoenig-data/raw/branch/master"
+OUT="data/tankerkoenig-data"
 
-if [ ! -d tankerkoenig-data ]; then
-  # --filter=blob:none : do not download file contents until they are needed
-  # --no-checkout      : do not unpack any files yet
-  git clone --filter=blob:none --no-checkout "$TK_REPO_URL" tankerkoenig-data
-fi
+download_file () {
+  local path=$1                                   # e.g. prices/2024/05/2024-05-01-prices.csv
+  local target="$OUT/$path.gz"
+  [ -s "$target" ] && return 0                    # already downloaded -> skip (so you can restart)
+  mkdir -p "$(dirname "$target")"
+  # -f: fail on 404, -u: login, --retry: try again on network hiccups. Write to .tmp first, rename when complete.
+  if curl -sSf --retry 3 -u "$TK_USER:$TK_PASS" "$BASE/$path" | gzip > "$target.tmp"; then
+    mv "$target.tmp" "$target"
+  else
+    rm -f "$target.tmp"
+    echo "  ! missing: $path"
+  fi
+}
 
-cd tankerkoenig-data
-git sparse-checkout init --cone
-FOLDERS=""
-for y in $YEARS; do FOLDERS="$FOLDERS prices/$y stations/$y"; done
-git sparse-checkout set $FOLDERS
-git checkout   # now only the chosen years are downloaded
+download_month () {
+  local y=$1 m=$2
+  local days
+  days=$(python3 -c "import calendar; print(calendar.monthrange($y, int('$m'))[1])")
+  for d in $(seq -w 1 "$days"); do
+    download_file "prices/$y/$m/$y-$m-$d-prices.csv"
+  done
+  # Stations: only the last snapshot of the month is needed (stations rarely change)
+  download_file "stations/$y/$m/$y-$m-$days-stations.csv"
+  echo "$y-$m done: $(du -sh "$OUT/prices/$y/$m" | cut -f1)"
+}
 
-echo "Done. Size per folder:"
-du -sh prices/* stations/*
+case "${1:-}" in
+  all)
+    for y in 2023 2024 2025; do
+      for m in 01 02 03 04 05 06 07 08 09 10 11 12; do download_month $y $m; done
+    done
+    ;;
+  [0-9][0-9][0-9][0-9])
+    download_month "$1" "$2"
+    ;;
+  *)
+    echo "usage: $0 all | <year> <month>"; exit 1
+    ;;
+esac
+echo "Total: $(du -sh "$OUT" | cut -f1)"

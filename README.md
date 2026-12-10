@@ -11,7 +11,7 @@ It answers a practical question for a commuter on the **Aalen – Ulm** route: *
 ## How it works
 
 ```
-Tankerkönig git repo ──► download_tankerkoenig.sh (sparse checkout 2023-2025) ──► gzip ──► upload_to_databricks.sh
+Tankerkönig file links ──► download_tankerkoenig.sh (2023-2025, gzipped) ──────────► upload_to_databricks.sh
 FRED Brent + EUR/USD, BW border, school holidays ──► download_reference.sh ─────────────────────┘
                                                                                                  ▼
                                                      Unity Catalog Volume  /Volumes/workspace/tank_timing/raw
@@ -81,9 +81,11 @@ cd tank-timing-ostalb
 bash scripts/download_reference.sh
 
 # 2. Tankerkönig data (needs a free registration, see docs/data_structure.md)
-export TK_REPO_URL="<clone URL from the Tankerkönig email>"
-bash scripts/download_tankerkoenig.sh
-python3 scripts/measure_month.py 2024 05          # size of one month, before uploading anything
+export TK_USER="<user name from the Tankerkönig email>"
+read -s TK_PASS && export TK_PASS                 # paste the password, press Enter
+bash scripts/download_tankerkoenig.sh 2024 05     # one month first
+python3 scripts/measure_month.py 2024 05          # size of one month, before downloading everything
+bash scripts/download_tankerkoenig.sh all
 
 # 3. Databricks (setup once: docs/databricks_setup.md)
 bash scripts/upload_to_databricks.sh reference

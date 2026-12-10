@@ -2,12 +2,14 @@
 
 Source: [Tankerkönig](https://creativecommons.tankerkoenig.de). Since 2013 every German petrol station must report
 every price change to the **Markttransparenzstelle für Kraftstoffe (MTS-K)** of the Bundeskartellamt within minutes.
-Tankerkönig collects these reports and publishes the history as CSV files in a git repository on Azure DevOps
-(`dev.azure.com/tankerkoenig/_git/tankerkoenig-data`).
+Tankerkönig collects these reports and publishes the history as CSV files in a git repository
+(`data.tankerkoenig.de/tankerkoenig-organization/tankerkoenig-data`, about 25 GB packed, over 100 GB unpacked,
+every day since 2014). Single files can also be downloaded directly, which is what `scripts/download_tankerkoenig.sh` does.
 
-**Access (checked December 2026):** the historical data is only given to **registered, verified users** who accept the
-terms: register at [onboarding.tankerkoenig.de](https://onboarding.tankerkoenig.de). The old database dump download is
-no longer offered.
+**Access (December 2026):** the historical data is only given to **registered, verified users** who accept the
+terms: register at [onboarding.tankerkoenig.de](https://onboarding.tankerkoenig.de). After a manual check (about one
+day for me) you get a personal user name and password for the repository by email. They must not be shared, so the
+scripts read them from environment variables and they never go into git.
 
 **Licence:** the historical data is **CC BY-NC-SA 4.0**:
 - **BY** – name Tankerkönig as the source (README footer + dashboard).
@@ -85,7 +87,7 @@ station). It gets replaced with real numbers in step 1._
   1,096 tiny folders: the small-files problem).
 - **Stations are small, prices are big** → the stations table will be **broadcast** in the join (step 3).
 - **Databricks Free Edition** can only reach a short list of trusted internet domains, so I download the files on my
-  laptop (sparse git checkout of only 2023 – 2025) and upload them gzipped to a Unity Catalog **Volume**. Free Edition also has daily fair-use limits, so I load and check
+  laptop (only the 2023 – 2025 files, gzipped while downloading) and upload them to a Unity Catalog **Volume**. Free Edition also has daily fair-use limits, so I load and check
   **month by month** instead of 36 months in one job.
 - Since the stations file is a daily snapshot, I only upload the **last snapshot of each month** (36 files) and keep
   the latest row per station. The 36 snapshots also show stations opening and closing (churn).
