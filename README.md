@@ -81,9 +81,7 @@ cd tank-timing-ostalb
 bash scripts/download_reference.sh
 
 # 2. Tankerkönig data (needs a free registration, see docs/data_structure.md)
-export TK_USER="<user name from the Tankerkönig email>"
-read -s TK_PASS && export TK_PASS                 # paste the password, press Enter
-bash scripts/download_tankerkoenig.sh 2024 05     # one month first
+bash scripts/download_tankerkoenig.sh 2024 05     # one month first; asks for the login from the email
 python3 scripts/measure_month.py 2024 05          # size of one month, before downloading everything
 bash scripts/download_tankerkoenig.sh all
 

@@ -5,18 +5,37 @@
 # we download only the files we need through Tankerkoenig's direct file links, and gzip them right away
 # (about 4-5x smaller on disk, and Spark reads .csv.gz directly).
 #
-# Before running, put your personal login from the Tankerkoenig email in two environment variables.
-# They are personal: never write them into a file in this repo.
-#   export TK_USER="<Benutzername from the email>"
-#   read -s TK_PASS && export TK_PASS        # paste the password, press Enter (nothing is shown)
+# The script asks for your personal Tankerkoenig login (from the email) when it starts.
+# The password is only kept in memory while the script runs, never written to a file.
+# (You can also set TK_USER and TK_PASS as environment variables before running it.)
 #
 # Run from the project folder:
 #   bash scripts/download_tankerkoenig.sh 2024 05     # one month (test first!)
 #   bash scripts/download_tankerkoenig.sh all         # 2023 - 2025, takes a few hours, can be restarted
 set -euo pipefail
 
-: "${TK_USER:?Please export TK_USER (see the top of this script)}"
-: "${TK_PASS:?Please export TK_PASS (see the top of this script)}"
+if [ -z "${TK_USER:-}" ]; then
+  read -r -p "Tankerkoenig Benutzername: " TK_USER
+fi
+if [ -z "${TK_PASS:-}" ]; then
+  read -r -s -p "Tankerkoenig Passwort (paste, then Enter; nothing is shown): " TK_PASS
+  echo
+fi
+# The password has the form xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx. If more text was pasted by accident
+# (e.g. the whole line from the email), keep only that part.
+TK_PASS=$(printf '%s' "$TK_PASS" | grep -oE '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' | head -1 || true)
+if [ -z "$TK_PASS" ]; then
+  echo "Could not find the password in what you pasted. Copy only the Passwort from the email and try again."
+  exit 1
+fi
+
+# Quick login test with one small file before downloading a whole month
+if ! curl -sSf -o /dev/null -u "$TK_USER:$TK_PASS" \
+     "https://data.tankerkoenig.de/tankerkoenig-organization/tankerkoenig-data/raw/branch/master/stations/2025/11/2025-11-09-stations.csv"; then
+  echo "Login failed: check the Benutzername and Passwort from the email."
+  exit 1
+fi
+echo "Login OK"
 
 BASE="https://data.tankerkoenig.de/tankerkoenig-organization/tankerkoenig-data/raw/branch/master"
 OUT="data/tankerkoenig-data"
@@ -29,6 +48,7 @@ download_file () {
   # -f: fail on 404, -u: login, --retry: try again on network hiccups. Write to .tmp first, rename when complete.
   if curl -sSf --retry 3 -u "$TK_USER:$TK_PASS" "$BASE/$path" | gzip > "$target.tmp"; then
     mv "$target.tmp" "$target"
+    echo "  $path"                                # show progress, one line per file
   else
     rm -f "$target.tmp"
     echo "  ! missing: $path"

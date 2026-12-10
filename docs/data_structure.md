@@ -36,8 +36,6 @@ tankerkoenig-data/
 
 ### Prices: one row per price *change*
 
-_Column names from the Tankerkönig documentation and earlier projects using the data; `scripts/measure_month.py`
-prints the real header, check it matches before step 3._
 
 | column | meaning |
 |---|---|
@@ -67,17 +65,24 @@ There is **no column for the federal state** and **no Autobahn flag**. I will de
 
 ## How big is it?
 
-| | estimate (before downloading) | measured (step 1, one month) |
-|---|---|---|
-| stations reporting | about 15,000 | _to fill_ |
-| price changes per day | about 300,000 – 500,000 rows | _to fill_ |
-| one daily prices CSV | about 20 – 40 MB (about 5 – 8 MB gzipped) | _to fill_ |
-| one year of prices | about 7 – 15 GB, 110 – 180 million rows | _× 12 from one month_ |
-| **2023 – 2025** | **about 20 – 45 GB, 350 – 550 million rows** | _× 36 from one month_ |
-| one stations CSV | about 3 – 5 MB | _to fill_ |
+Measured on May 2024 with `scripts/measure_month.py` (December 2026):
 
-_The estimate column is my guess from the number of stations and how often prices change (several times a day per
-station). It gets replaced with real numbers in step 1._
+| | estimate before downloading | **measured (May 2024)** |
+|---|---|---|
+| stations in the stations file | about 15,000 | **17,298** |
+| stations with at least one price change | – | **15,059** |
+| price change rows per day | 300,000 – 500,000 | **403,645** |
+| price change rows per station and day | – | **26.8** |
+| one daily prices CSV | 20 – 40 MB | **33.9 MB** (about 10 MB gzipped) |
+| one month of prices | – | **1,051 MB CSV, 305 MB gzipped, 12.5 million rows** |
+| **2023 – 2025 (x 36)** | 20 – 45 GB, 350 – 550 million rows | **about 38 GB CSV, 11 GB gzipped, 450 million rows** |
+| one stations CSV | 3 – 5 MB | **1.2 MB gzipped** |
+
+The real columns match the documentation: prices `date, station_uuid, diesel, e5, e10, dieselchange, e5change,
+e10change`; stations `uuid, name, brand, street, house_number, post_code, city, latitude, longitude, first_active,
+openingtimes_json`. `first_active` can be `1970-01-01` (unknown), so it is not used.
+
+Gzip makes the files about **3.4x smaller**, which matters for the upload to Databricks (11 GB instead of 38 GB).
 
 ## What this means for the project
 
