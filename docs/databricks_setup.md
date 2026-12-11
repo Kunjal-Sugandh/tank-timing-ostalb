@@ -16,8 +16,10 @@
      because `05_sql_analysis` reads `../sql/price_patterns.sql` from the repo.
    - or **upload from the Mac**:
      ```bash
-     databricks workspace import-dir . /Workspace/Users/<your-email>/tank-timing-ostalb --overwrite
+     databricks workspace import-dir notebooks /Workspace/Users/<your-email>/tank-timing-ostalb/notebooks --overwrite
+     databricks workspace import-dir sql /Workspace/Users/<your-email>/tank-timing-ostalb/sql --overwrite
      ```
+     Only copy these two folders: `import-dir .` would also try to copy the 10 GB `data/` folder.
 5. **Compute:** Free Edition only has **serverless** compute. Choose *Serverless* at the top of the notebook.
    Things that do not work on serverless: `df.rdd`, `cache()` / `persist()`, custom Spark configs (except a few like
    the time zone). The notebooks already avoid them.

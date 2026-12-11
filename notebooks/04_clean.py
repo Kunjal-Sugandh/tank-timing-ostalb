@@ -101,18 +101,25 @@ print("Stations in BW:", stations_pd["in_bw"].sum())
 
 # MAGIC %md
 # MAGIC ### Autobahn stations
-# MAGIC There is no Autobahn flag either. Autobahn stations usually have words like "BAB", "Autobahn",
-# MAGIC "Raststätte" or the operator "Tank & Rast" / "Serways" in their name or brand. "Autohof" stations are just
-# MAGIC next to the Autobahn exit and priced like normal stations, so they are **not** counted as Autobahn.
+# MAGIC There is no Autobahn flag either. Motorway service stations show it in the name or street:
+# MAGIC "A5 Bruchsal West", "BAB A81 Wunnenstein Ost", "Hardtwald West - A 5", Aral's "BAT ..." (Bundesautobahntankstelle,
+# MAGIC street just "A"), or "Raststätte" / "Tank & Rast". Stations that are only **near** the Autobahn are priced like
+# MAGIC normal stations, so we exclude "Autohof", "Truckstop", "Autobahnzubringer", "Autobahnkreuz" and streets like
+# MAGIC "An der BAB" / "An der A81". (The first version only looked at name + brand and found 1 station in BW; checking
+# MAGIC the 60 most expensive BW stations showed that the motorway info is mostly in the street.)
 
 # COMMAND ----------
 
-AUTOBAHN_PATTERN = r"(?i)(\bbab\b|autobahn|rastst[aä]tte|rastanlage|tank\s*(&|und)\s*rast|serways)"
+AUTOBAHN_PATTERN = r"(?i)(\bbat\b|\bbab\b|\ba ?[0-9]{1,2}\b|autobahn|rastst[aä]tte|rastanlage|tank\s*(&|und)\s*rast|serways)"
+NEAR_AUTOBAHN_PATTERN = r"(?i)(zubringer|autohof|autobahnkreuz|truckstop|an der (bab|autobahn)\b|an der a ?[0-9]+$)"
 
 stations = (
     spark.createDataFrame(stations_pd)
     .withColumn("is_autobahn",
-                F.concat_ws(" ", F.coalesce("name", F.lit("")), F.coalesce("brand", F.lit(""))).rlike(AUTOBAHN_PATTERN))
+                (F.concat_ws(" ", "name", "brand", "street").rlike(AUTOBAHN_PATTERN)
+                 | (F.trim("street") == "A"))                                   # Aral motorway stations: street "A"
+                & ~F.concat_ws(" ", "name", "street").rlike(NEAR_AUTOBAHN_PATTERN))
+    .withColumn("is_autobahn", F.coalesce("is_autobahn", F.lit(False)))
     .withColumn("region",
                 F.when(F.col("in_bw") & (F.col("km_to_aalen") <= AALEN_RADIUS_KM), "Aalen area")
                  .when(F.col("in_bw"), "rest of BW")
@@ -121,7 +128,7 @@ stations = (
 stations.write.mode("overwrite").option("overwriteSchema", True).saveAsTable("stations")
 
 # Check the Autobahn flag by eye: these names should all be motorway service stations
-display(spark.sql("SELECT name, brand, city FROM stations WHERE in_bw AND is_autobahn ORDER BY city"))
+display(spark.sql("SELECT name, brand, street, city FROM stations WHERE in_bw AND is_autobahn ORDER BY city"))
 
 # COMMAND ----------
 

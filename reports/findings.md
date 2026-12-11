@@ -34,6 +34,30 @@ about 663M single fuel prices (E10 + Diesel). Results from the `data_quality` ta
   Gaps over 72 h are not filled, so a closed station does not show an old price.
 
 ## Price patterns (step 5)
+
+All numbers: BW stations, hourly prices 2023 – 2025 (notebook `05_sql_analysis`, queries in `sql/price_patterns.sql`).
+
+| Question | Diesel | E10 |
+|---|---|---|
+| Cheapest hour | 21:00 | 21:00 |
+| Most expensive hour | 7:00 | 7:00 |
+| Difference cheapest vs. most expensive hour | **9.9 ct/L** | **9.0 ct/L** |
+| Aalen area (48 / 43 stations) | 1.648 € | 1.731 € |
+| Rest of BW (2,000 / 1,925 stations) | 1.656 € | 1.731 € |
+| Autobahn premium (52 / 50 motorway stations with prices; 64 flagged in BW) | **+45.8 ct/L** | **+48.4 ct/L** |
+
+- **When** you refuel matters far more than **where** in BW: the Aalen area is only 0.8 ct cheaper for Diesel and equal for E10.
+- Filling 50 L at 21:00 instead of 7:00 saves about 5 €.
+- Motorway service stations cost about 46 – 48 ct more per litre (Diesel 2.11 € vs 1.65 €).
+- Brands (Diesel, at least 20 stations, without motorway stations): supermarket stations 1.609 €, JET 1.628 €,
+  ESSO 1.661 €, SHELL 1.663 €: the big brands are about 5 ct more expensive than the cheapest.
+
+**A bug I found:** the first Autobahn rule only looked at station name + brand and found a single BW station
+("Shell Kronau Am Autobahnzubringer", which is not on the motorway), so the "premium" came out as −0.9 ct.
+Sorting BW stations by price showed that the 60 most expensive were all motorway stations, and that the motorway
+is mostly written in the **street** ("A5 Bruchsal West", "BAB A81 Wunnenstein Ost", Aral: street "A").
+The new rule also checks the street and excludes stations that are only near the motorway ("Autohof",
+"Autobahnzubringer", "An der BAB"). Known misses: 2 ENI stations with unusual addresses (e.g. "Jagsttal-Ost").
 ## Aalen – Ulm route (step 6)
 ## School holidays (step 7)
 ## Rockets and feathers (step 8)

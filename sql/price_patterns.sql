@@ -85,9 +85,10 @@ GROUP BY fuel;
 
 -- name: brands
 -- Cheapest and most expensive brands in BW (at least 20 stations).
-SELECT fuel, brand, COUNT(DISTINCT station_uuid) AS stations, ROUND(AVG(price), 4) AS avg_price
+-- UPPER() so that "Esso" and "ESSO" count as one brand.
+SELECT fuel, UPPER(TRIM(brand)) AS brand, COUNT(DISTINCT station_uuid) AS stations, ROUND(AVG(price), 4) AS avg_price
 FROM prices_hourly
 WHERE region IN ('Aalen area', 'rest of BW') AND NOT is_autobahn
-GROUP BY fuel, brand
+GROUP BY fuel, UPPER(TRIM(brand))
 HAVING COUNT(DISTINCT station_uuid) >= 20
 ORDER BY fuel, avg_price
