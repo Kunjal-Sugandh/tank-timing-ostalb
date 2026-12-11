@@ -69,6 +69,7 @@ _Filled in after running the notebooks on the real data (see [`reports/findings.
 | Cheapest / most expensive hour in BW | 21:00 / 7:00 (9.9 ct Diesel, 9.0 ct E10 apart) |
 | Aalen area vs. rest of BW | Diesel −0.8 ct/L, E10 ±0 |
 | Autobahn premium | +45.8 ct/L Diesel, +48.4 ct/L E10 |
+| Aalen – Ulm commuter: refuel on the way home (17–19 h) instead of to work (6–8 h) | 6.9 ct/L cheaper, about 127 € per year |
 | Price change at the start of BW school holidays (vs. other states) | _ ct/L |
 | Rockets and feathers: rises vs. falls passed on after 1 day | _ vs. _ |
 | Model vs. best fixed hour, € per year | _ € |

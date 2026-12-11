@@ -59,6 +59,25 @@ is mostly written in the **street** ("A5 Bruchsal West", "BAB A81 Wunnenstein Os
 The new rule also checks the street and excludes stations that are only near the motorway ("Autohof",
 "Autobahnzubringer", "An der BAB"). Known misses: 2 ENI stations with unusual addresses (e.g. "Jagsttal-Ost").
 ## Aalen – Ulm route (step 6)
+
+Stations within 3 km of the route Aalen – Oberkochen – Heidenheim – Herbrechtingen – Langenau – Ulm,
+average prices in 2025, hours 6:00 – 21:00 (notebook `06_route`).
+
+| | Diesel | E10 |
+|---|---|---|
+| Stations on the route (2 of them on the A7, Lonetal) | 36 | 33 |
+| Morning trip 6 – 8 h (without Autobahn) | 1.643 € | 1.712 € |
+| Evening trip 17 – 19 h (without Autobahn) | 1.574 € | 1.643 € |
+| **Saving evening vs. morning** | **6.9 ct/L** | **6.9 ct/L** |
+| Cheapest station (on average) | 1.561 € (BayWa, Langenau) | 1.619 € (PIN, Langenau) |
+| Middle station (median) | 1.593 € | 1.670 € |
+| Most expensive (Autobahn A7 Lonetal) | 2.123 € | 2.200 € |
+
+- **The hour matters more than the station:** evening vs. morning saves 6.9 ct/L, the cheapest station vs. the
+  median station only about 3 – 5 ct/L.
+- For a commuter who tanks about 1,850 L per year, refuelling on the way home saves about **127 € per year**.
+- Almost every station is most expensive at 7:00, exactly when commuters drive to work.
+- Never refuel at the A7 service station: about 50 ct/L more than the stations in Langenau or Heidenheim.
 ## School holidays (step 7)
 ## Rockets and feathers (step 8)
 ## Cheapest hour model (step 9)
