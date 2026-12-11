@@ -79,5 +79,23 @@ average prices in 2025, hours 6:00 – 21:00 (notebook `06_route`).
 - Almost every station is most expensive at 7:00, exactly when commuters drive to work.
 - Never refuel at the A7 service station: about 50 ct/L more than the stations in Langenau or Heidenheim.
 ## School holidays (step 7)
+
+15 BW school holidays starting 2023 – 2025. Change = average price in the first holiday week minus the week
+before. "vs. other states" = BW minus the other states (difference-in-differences), which removes oil and euro moves
+(notebook `07_holidays`, ± = standard error over holidays).
+
+| | Holidays | BW price change (plain) | Change vs. other states |
+|---|---|---|---|
+| Diesel, all holidays | 15 | +0.50 ct | **−0.01 ± 0.09 ct** |
+| Diesel, summer | 3 | +1.73 ct | +0.33 ± 0.24 ct |
+| E10, all holidays | 15 | +0.42 ct | **−0.07 ± 0.13 ct** |
+| E10, summer | 3 | +0.90 ct | −0.26 ± 0.29 ct |
+
+- **No holiday effect.** BW prices do rise a little in the first holiday week (+0.4 to +1.7 ct), but they rise
+  just as much in the other states, so it is the general market (oil price, summer demand), not the BW holiday.
+- The largest single effect was 1.3 ct (E10); most are well below 1 ct, much smaller than the 9 – 10 ct between
+  7:00 and 21:00 on any normal day.
+- Caveat: only 3 summer holidays, and some other states are on holiday at the same time, which makes the
+  comparison weaker.
 ## Rockets and feathers (step 8)
 ## Cheapest hour model (step 9)
