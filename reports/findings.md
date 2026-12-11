@@ -42,11 +42,13 @@ All numbers: BW stations, hourly prices 2023 – 2025 (notebook `05_sql_analysis
 | Cheapest hour | 21:00 | 21:00 |
 | Most expensive hour | 7:00 | 7:00 |
 | Difference cheapest vs. most expensive hour | **9.9 ct/L** | **9.0 ct/L** |
-| Aalen area (48 / 43 stations) | 1.648 € | 1.731 € |
-| Rest of BW (2,000 / 1,925 stations) | 1.656 € | 1.731 € |
+| Aalen area (48 / 43 stations, without Autobahn) | 1.648 € | 1.731 € |
+| Rest of BW (1,949 / 1,876 stations, without Autobahn) | 1.648 € | 1.722 € |
 | Autobahn premium (52 / 50 motorway stations with prices; 64 flagged in BW) | **+45.8 ct/L** | **+48.4 ct/L** |
 
-- **When** you refuel matters far more than **where** in BW: the Aalen area is only 0.8 ct cheaper for Diesel and equal for E10.
+- **When** you refuel matters far more than **where** in BW: the Aalen area costs the same as the rest of BW for Diesel
+  (+0.1 ct) and 1.0 ct more for E10. (Before the Autobahn fix, motorway stations made the rest of BW look 0.8 ct more expensive.)
+- Motorway stations don't follow the 7:00 / 21:00 pattern: their price is flat all day (see `figures/autobahn_by_hour.png`).
 - Filling 50 L at 21:00 instead of 7:00 saves about 5 €.
 - Motorway service stations cost about 46 – 48 ct more per litre (Diesel 2.11 € vs 1.65 €).
 - Brands (Diesel, at least 20 stations, without motorway stations): supermarket stations 1.609 €, JET 1.628 €,
