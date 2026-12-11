@@ -1,0 +1,1 @@
+The CSV files in this folder are derived from Tankerkoenig historical price data (https://creativecommons.tankerkoenig.de) and are licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Brent crude: EIA via FRED (DCOILBRENTEU).

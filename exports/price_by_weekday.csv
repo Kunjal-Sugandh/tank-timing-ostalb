@@ -1,0 +1,15 @@
+fuel,weekday,weekday_name,avg_price
+diesel,1,Sunday,1.6565
+diesel,2,Monday,1.6583
+diesel,3,Tuesday,1.656
+diesel,4,Wednesday,1.6552
+diesel,5,Thursday,1.6549
+diesel,6,Friday,1.6549
+diesel,7,Saturday,1.6557
+e10,1,Sunday,1.731
+e10,2,Monday,1.7317
+e10,3,Tuesday,1.7298
+e10,4,Wednesday,1.7297
+e10,5,Thursday,1.7299
+e10,6,Friday,1.7303
+e10,7,Saturday,1.731

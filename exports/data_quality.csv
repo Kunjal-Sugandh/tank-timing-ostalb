@@ -1,0 +1,15 @@
+check,fuel,value
+price rows: above 3.0 EUR,diesel,321.0
+price rows: zero or negative,e10,266.0
+price rows: ok,diesel,338975735.0
+price rows: zero or negative,diesel,590.0
+price rows: ok,e10,323991493.0
+price rows: above 3.0 EUR,e10,210.0
+duplicate rows removed,both,649.0
+short spikes removed,e10,2115.0
+short spikes removed,diesel,3732.0
+clean price changes,both,662960732.0
+price changes without station data,both,59680.0
+gaps longer than 72 h,e10,83687.0
+gaps longer than 72 h,diesel,108747.0
+hourly rows,both,161889626.0

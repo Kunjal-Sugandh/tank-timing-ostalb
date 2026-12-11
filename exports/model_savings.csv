@@ -1,0 +1,6 @@
+comparison,eur_per_year,litres_per_year
+model vs. refuelling at a random hour,60.78134712770219,1848.0
+model vs. best fixed hour (21:00),14.742756605284244,1848.0
+best fixed hour vs. random hour,46.03859052241795,1848.0
+model vs. morning commute 7:00,217.04499839871906,1848.0
+perfect knowledge vs. random hour (upper limit),74.68271382105688,1848.0

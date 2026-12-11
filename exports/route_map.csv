@@ -1,0 +1,88 @@
+station_uuid,name,brand,city,lat,lon,is_autobahn,km_from_aalen,fuel,avg_price_2025,cheapest_hour
+97c875ea-29a7-4b64-b583-370a8d93f359,Esso Tankstelle,ESSO,ULM,48.395256,9.96771,False,53.7,diesel,1.618,21
+4bdaf7a5-6655-4d66-9a77-2ab87cf58060,Freie Tankstelle Langenau  GbR,Freie,Langenau,48.488223,10.120621,False,40.3,diesel,1.548,9
+904d3a45-df30-4afc-ac2b-db080f86316b,Freie Tankstelle Aalen,,Aalen,48.83509,10.08867,False,0.0,diesel,1.574,21
+9ba46057-2729-4dfc-9e62-22a65083a9da,Esso Tankstelle,ESSO,ULM,48.397065,9.976389,False,53.7,diesel,1.613,21
+6ffb18d7-59ac-446b-bd04-db46533ee403,OIL! Tankstelle Herbrechtingen,OIL!,Herbrechtingen,48.6184,10.1823,False,25.0,e10,1.634,20
+480acb9f-eaff-4806-83b7-b8c68a330269,Shell Ulm Blaubeurer Str. 101,Shell,Ulm,48.401091,9.955629,False,53.7,diesel,1.614,21
+6536b656-e579-4a10-af7c-751cb7db4def,Aral Tankstelle,ARAL,Ulm,48.389088,9.978195,False,53.7,e10,1.695,21
+8070b56c-7c9c-42f7-8121-3e381efa9d53,Esso Station,ESSO,Aalen,48.861236,10.103173,False,0.0,diesel,1.614,20
+ab481fb9-4071-4984-baa1-13643f633332,Aral Tankstelle,ARAL,Aalen,48.832024,10.087991,False,1.0,diesel,1.612,19
+84db67bd-0766-4099-b1cd-0084f7ab936e,AVIA Tankstelle,AVIA,Ulm,48.40195341,9.97440246,False,53.7,e10,1.661,21
+72bfdc73-e483-4078-a334-5f65ee988554,RAN Station,RAN,Aalen,48.8278,10.0773,False,1.0,diesel,1.591,19
+0c4467bd-0382-473a-b6cb-ff3137ed8d49,RAN Station,RAN,Heidenheim,48.68,10.1325,False,17.4,diesel,1.579,16
+8070b56c-7c9c-42f7-8121-3e381efa9d53,Esso Station,ESSO,Aalen,48.861236,10.103173,False,0.0,e10,1.702,20
+daf3dbcf-3c28-401a-83ec-40bfb3539e69,tankpoint Tankstelle,tankpoint,Aalen,48.838612,10.077671,False,0.0,e10,1.672,19
+e60c5184-9859-4cda-8279-516ede5fb0c6,Tankstelle Widmann,Freie,Aalen,48.823734,10.06677,False,1.0,diesel,1.572,16
+a9a77bf4-bfc3-43f9-b51a-6606d06cad95,RAN Station,RAN,Ulm,48.4017,9.975,False,53.7,diesel,1.588,21
+f96147d9-9e35-44c7-96d9-2c6134eee11b,AVIA Tankstelle,AVIA,Heidenheim an der Brenz,48.70002,10.13778,False,16.3,diesel,1.595,16
+01542240-ed1f-4082-8490-e59c24f49ad9,Karl + E. Balle GbR,,Oberkochen,48.78593,10.114871,False,6.0,e10,1.694,7
+7bf6d705-421c-411a-8ecb-5a505d42d513,Aral Tankstelle,ARAL,Herbrechtingen,48.627674,10.18718,False,23.9,diesel,1.62,21
+5435878b-9905-49da-8408-76c3cccb4826,Aral Tankstelle,ARAL,Heidenheim,48.690636,10.165861,False,17.4,e10,1.688,21
+3f5d968f-ad51-4343-9104-2955a533ba7a,Tankstelle am Kaufland,Kaufland,Heidenheim,48.7129,10.161,False,15.1,e10,1.639,20
+337c6545-8a13-4e25-b6f3-d8161a4d7361,Esso Station,ESSO,Aalen,48.823104,10.121005,False,2.0,e10,1.686,19
+36574a40-ad27-4036-92f0-560ae140f871,Esso Tankstelle,ESSO,ULM,48.399495,9.977803,False,53.7,e10,1.708,21
+97c875ea-29a7-4b64-b583-370a8d93f359,Esso Tankstelle,ESSO,ULM,48.395256,9.96771,False,53.7,e10,1.694,21
+9ba46057-2729-4dfc-9e62-22a65083a9da,Esso Tankstelle,ESSO,ULM,48.397065,9.976389,False,53.7,e10,1.677,21
+9bb515a4-c551-41b8-a8a1-e120f29474fd,"Aalen, Carl-Zeiss-Straße",SWE Südwestenergie GmbH,Aalen,48.824776,10.070431,False,1.0,diesel,1.568,19
+1c32e010-fcc4-4dac-bc20-a46abbc877a6,Tankstelle am Kaufland,Kaufland,Heidenheim,48.6799,10.1278,False,17.4,diesel,1.574,16
+daf3dbcf-3c28-401a-83ec-40bfb3539e69,tankpoint Tankstelle,tankpoint,Aalen,48.838612,10.077671,False,0.0,diesel,1.593,19
+4bf5e066-f7c5-4271-bb90-503c1c070afa,Gartenmeier Tank&Lotto-Shop,,Aalen,48.824577,10.120982,False,2.0,e10,1.696,20
+bf62d99f-4d7b-45f0-8059-cbbb723d2f78,JET GIENGEN FROSTELSTR. 2,JET,GIENGEN,48.6108661,10.2107034,False,25.0,diesel,1.569,16
+337c6545-8a13-4e25-b6f3-d8161a4d7361,Esso Station,ESSO,Aalen,48.823104,10.121005,False,2.0,diesel,1.609,19
+72bfdc73-e483-4078-a334-5f65ee988554,RAN Station,RAN,Aalen,48.8278,10.0773,False,1.0,e10,1.672,19
+d299da0e-222b-4986-1432-800e38da81de,ELO Aalen,ELO,Aalen-Wasseralfingen,48.854562,10.101155,False,0.0,e10,1.673,19
+6c24005c-9cea-4ea3-a6fa-f84ca549eb51,LD Tankstelle Heidenheim,,Heidenheim,48.694225311279,10.158577919006,False,17.4,e10,1.634,20
+e1a15081-25c1-9107-e040-0b0a3dfe563c,"Ulm, Keplerstr. 2",HEM,Ulm,48.4024,9.9939,False,53.7,e10,1.655,21
+0d5b7bb1-0943-4638-9133-8863b34de019,Aral Tankstelle,ARAL,Oberkochen,48.775677,10.098891,False,7.2,diesel,1.609,19
+105307c4-8562-45e4-9cc2-a04ef4a19400,Aral Tankstelle,ARAL,Ulm,48.406403,9.996263,False,52.7,diesel,1.605,21
+f96147d9-9e35-44c7-96d9-2c6134eee11b,AVIA Tankstelle,AVIA,Heidenheim an der Brenz,48.70002,10.13778,False,16.3,e10,1.65,20
+bf62d99f-4d7b-45f0-8059-cbbb723d2f78,JET GIENGEN FROSTELSTR. 2,JET,GIENGEN,48.6108661,10.2107034,False,25.0,e10,1.628,16
+005056a9-4231-1edd-999c-afabd813e484,ENI,AGIP ENI,Giengen Lonetal,48.585018,10.177258,True,29.1,e10,2.2,10
+7bf6d705-421c-411a-8ecb-5a505d42d513,Aral Tankstelle,ARAL,Herbrechtingen,48.627674,10.18718,False,23.9,e10,1.679,21
+ab60875f-d239-44df-b425-518d76a87819,BFT,BFT,Ulm,48.401623,9.975566,False,53.7,e10,1.653,21
+e51f1110-7dc1-4f40-bd64-1495229268af,RAN Station,RAN,Ulm,48.4116,10.0055,False,51.6,diesel,1.58,21
+5435878b-9905-49da-8408-76c3cccb4826,Aral Tankstelle,ARAL,Heidenheim,48.690636,10.165861,False,17.4,diesel,1.625,17
+e51f1110-7dc1-4f40-bd64-1495229268af,RAN Station,RAN,Ulm,48.4116,10.0055,False,51.6,e10,1.642,21
+ce858942-694f-454d-99d3-4ed568f964b1,"Aral Tankstelle, BAT Lonetal Ost",ARAL,Giengen,48.5829,10.1771,True,29.1,e10,2.199,12
+ab60875f-d239-44df-b425-518d76a87819,BFT,BFT,Ulm,48.401623,9.975566,False,53.7,diesel,1.589,12
+84db67bd-0766-4099-b1cd-0084f7ab936e,AVIA Tankstelle,AVIA,Ulm,48.40195341,9.97440246,False,53.7,diesel,1.597,12
+d8a3a0d8-6c00-413b-911b-c01d676d3efc,Shell Heidenheim Noerdlinger Str. 71,Shell,Heidenheim,48.690569,10.164588,False,17.4,diesel,1.614,17
+1c32e010-fcc4-4dac-bc20-a46abbc877a6,Tankstelle am Kaufland,Kaufland,Heidenheim,48.6799,10.1278,False,17.4,e10,1.632,20
+d5ba739b-b828-4381-8fef-a2be01a9179e,Shell Koenigsbronn Heidenheimer Str. 6,Shell,Koenigsbronn,48.740129,10.115569,False,10.6,diesel,1.609,17
+e1a15081-256e-9107-e040-0b0a3dfe563c,"Heidenheim, Carl-Schwenk-Str. 44",HEM,Heidenheim,48.657419,10.160706,False,20.7,e10,1.635,20
+4cd9a193-c53d-42cd-a6e3-c2c19a255116,PIN Service-Station,PIN Service-Station,Langenau,48.495647,10.117445,False,39.3,diesel,1.57,12
+4cd9a193-c53d-42cd-a6e3-c2c19a255116,PIN Service-Station,PIN Service-Station,Langenau,48.495647,10.117445,False,39.3,e10,1.619,16
+0d5b7bb1-0943-4638-9133-8863b34de019,Aral Tankstelle,ARAL,Oberkochen,48.775677,10.098891,False,7.2,e10,1.685,19
+105307c4-8562-45e4-9cc2-a04ef4a19400,Aral Tankstelle,ARAL,Ulm,48.406403,9.996263,False,52.7,e10,1.665,21
+dce91c1f-80ea-4a60-be4c-c94b46140a07,Sb Heidenheim Giengener Strasse 76,SB,Heidenheim,48.66677,10.162385,False,19.6,diesel,1.578,16
+429655e0-fc8a-46dc-936d-fad566d539ec,Esso Tankstelle,ESSO,ULM,48.459504,10.033637,False,46.5,diesel,1.631,11
+d5ba739b-b828-4381-8fef-a2be01a9179e,Shell Koenigsbronn Heidenheimer Str. 6,Shell,Koenigsbronn,48.740129,10.115569,False,10.6,e10,1.67,19
+ce858942-694f-454d-99d3-4ed568f964b1,"Aral Tankstelle, BAT Lonetal Ost",ARAL,Giengen,48.5829,10.1771,True,29.1,diesel,2.121,10
+769e0b9c-1aed-42dc-9099-b8b2f25f6b2f,AVIA Tankstelle,AVIA,Aalen,48.84853,10.09746,False,0.0,e10,1.688,20
+49b43006-e59e-4af3-819a-14831d124fc7,Shell Langenau Kiesgraeble 2,Shell,Langenau,48.493252,10.107826,False,40.3,e10,1.651,19
+a9a77bf4-bfc3-43f9-b51a-6606d06cad95,RAN Station,RAN,Ulm,48.4017,9.975,False,53.7,e10,1.652,21
+e1a15081-25c1-9107-e040-0b0a3dfe563c,"Ulm, Keplerstr. 2",HEM,Ulm,48.4024,9.9939,False,53.7,diesel,1.593,21
+904d3a45-df30-4afc-ac2b-db080f86316b,Freie Tankstelle Aalen,,Aalen,48.83509,10.08867,False,0.0,e10,1.66,20
+49b43006-e59e-4af3-819a-14831d124fc7,Shell Langenau Kiesgraeble 2,Shell,Langenau,48.493252,10.107826,False,40.3,diesel,1.589,11
+6ffb18d7-59ac-446b-bd04-db46533ee403,OIL! Tankstelle Herbrechtingen,OIL!,Herbrechtingen,48.6184,10.1823,False,25.0,diesel,1.576,20
+e1a15081-256e-9107-e040-0b0a3dfe563c,"Heidenheim, Carl-Schwenk-Str. 44",HEM,Heidenheim,48.657419,10.160706,False,20.7,diesel,1.577,16
+dce91c1f-80ea-4a60-be4c-c94b46140a07,Sb Heidenheim Giengener Strasse 76,SB,Heidenheim,48.66677,10.162385,False,19.6,e10,1.645,20
+6536b656-e579-4a10-af7c-751cb7db4def,Aral Tankstelle,ARAL,Ulm,48.389088,9.978195,False,53.7,diesel,1.631,21
+f7d42ee6-88a6-4269-9600-e916fb075c56,Shell Giengen Am Buehlfeld 3,Shell,Giengen,48.615454,10.20659,False,25.0,diesel,1.599,15
+d299da0e-222b-4986-1432-800e38da81de,ELO Aalen,ELO,Aalen-Wasseralfingen,48.854562,10.101155,False,0.0,diesel,1.591,19
+4bf5e066-f7c5-4271-bb90-503c1c070afa,Gartenmeier Tank&Lotto-Shop,,Aalen,48.824577,10.120982,False,2.0,diesel,1.597,20
+4bdaf7a5-6655-4d66-9a77-2ab87cf58060,Freie Tankstelle Langenau  GbR,Freie,Langenau,48.488223,10.120621,False,40.3,e10,1.63,13
+d8a3a0d8-6c00-413b-911b-c01d676d3efc,Shell Heidenheim Noerdlinger Str. 71,Shell,Heidenheim,48.690569,10.164588,False,17.4,e10,1.686,19
+ab481fb9-4071-4984-baa1-13643f633332,Aral Tankstelle,ARAL,Aalen,48.832024,10.087991,False,1.0,e10,1.692,19
+769e0b9c-1aed-42dc-9099-b8b2f25f6b2f,AVIA Tankstelle,AVIA,Aalen,48.84853,10.09746,False,0.0,diesel,1.613,20
+3f5d968f-ad51-4343-9104-2955a533ba7a,Tankstelle am Kaufland,Kaufland,Heidenheim,48.7129,10.161,False,15.1,diesel,1.578,18
+01542240-ed1f-4082-8490-e59c24f49ad9,Karl + E. Balle GbR,,Oberkochen,48.78593,10.114871,False,6.0,diesel,1.597,7
+0c4467bd-0382-473a-b6cb-ff3137ed8d49,RAN Station,RAN,Heidenheim,48.68,10.1325,False,17.4,e10,1.636,20
+480acb9f-eaff-4806-83b7-b8c68a330269,Shell Ulm Blaubeurer Str. 101,Shell,Ulm,48.401091,9.955629,False,53.7,e10,1.678,21
+6c24005c-9cea-4ea3-a6fa-f84ca549eb51,LD Tankstelle Heidenheim,,Heidenheim,48.694225311279,10.158577919006,False,17.4,diesel,1.578,16
+f7d42ee6-88a6-4269-9600-e916fb075c56,Shell Giengen Am Buehlfeld 3,Shell,Giengen,48.615454,10.20659,False,25.0,e10,1.661,15
+52947e83-e349-4129-b47f-f747cbb9328f,BayWa Tankstelle Langenau,BayWa,Langenau,48.49205,10.12469,False,39.3,diesel,1.561,12
+005056a9-4231-1edd-999c-afabd813e484,ENI,AGIP ENI,Giengen Lonetal,48.585018,10.177258,True,29.1,diesel,2.123,11
+429655e0-fc8a-46dc-936d-fad566d539ec,Esso Tankstelle,ESSO,ULM,48.459504,10.033637,False,46.5,e10,1.686,11
+36574a40-ad27-4036-92f0-560ae140f871,Esso Tankstelle,ESSO,ULM,48.399495,9.977803,False,53.7,diesel,1.632,21

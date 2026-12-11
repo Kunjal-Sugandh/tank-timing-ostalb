@@ -1,0 +1,97 @@
+fuel,station_type,hour,stations,avg_price
+diesel,Autobahn,0,52,2.117
+diesel,Autobahn,1,52,2.117
+diesel,Autobahn,2,52,2.1183
+diesel,Autobahn,3,52,2.1182
+diesel,Autobahn,4,52,2.118
+diesel,Autobahn,5,52,2.1123
+diesel,Autobahn,6,52,2.1082
+diesel,Autobahn,7,52,2.1075
+diesel,Autobahn,8,52,2.1022
+diesel,Autobahn,9,52,2.1011
+diesel,Autobahn,10,52,2.1006
+diesel,Autobahn,11,52,2.1003
+diesel,Autobahn,12,52,2.1006
+diesel,Autobahn,13,52,2.1004
+diesel,Autobahn,14,52,2.1007
+diesel,Autobahn,15,52,2.1007
+diesel,Autobahn,16,52,2.1007
+diesel,Autobahn,17,52,2.1006
+diesel,Autobahn,18,52,2.1004
+diesel,Autobahn,19,52,2.1005
+diesel,Autobahn,20,52,2.101
+diesel,Autobahn,21,52,2.1014
+diesel,Autobahn,22,52,2.1027
+diesel,Autobahn,23,52,2.1151
+diesel,not Autobahn,0,1997,1.6437
+diesel,not Autobahn,1,1997,1.6449
+diesel,not Autobahn,2,1997,1.6449
+diesel,not Autobahn,3,1997,1.645
+diesel,not Autobahn,4,1997,1.645
+diesel,not Autobahn,5,1997,1.656
+diesel,not Autobahn,6,1997,1.6646
+diesel,not Autobahn,7,1997,1.7199
+diesel,not Autobahn,8,1997,1.6804
+diesel,not Autobahn,9,1997,1.6692
+diesel,not Autobahn,10,1997,1.6664
+diesel,not Autobahn,11,1997,1.6356
+diesel,not Autobahn,12,1997,1.6551
+diesel,not Autobahn,13,1997,1.653
+diesel,not Autobahn,14,1997,1.6401
+diesel,not Autobahn,15,1997,1.6449
+diesel,not Autobahn,16,1997,1.6344
+diesel,not Autobahn,17,1997,1.6286
+diesel,not Autobahn,18,1997,1.6273
+diesel,not Autobahn,19,1997,1.6272
+diesel,not Autobahn,20,1997,1.6292
+diesel,not Autobahn,21,1997,1.6196
+diesel,not Autobahn,22,1997,1.6276
+diesel,not Autobahn,23,1997,1.6424
+e10,Autobahn,0,50,2.2177
+e10,Autobahn,1,50,2.2177
+e10,Autobahn,2,50,2.2189
+e10,Autobahn,3,50,2.219
+e10,Autobahn,4,50,2.2198
+e10,Autobahn,5,50,2.2128
+e10,Autobahn,6,50,2.2081
+e10,Autobahn,7,50,2.2069
+e10,Autobahn,8,50,2.2015
+e10,Autobahn,9,50,2.2007
+e10,Autobahn,10,50,2.2003
+e10,Autobahn,11,50,2.2001
+e10,Autobahn,12,50,2.2004
+e10,Autobahn,13,50,2.2
+e10,Autobahn,14,50,2.2004
+e10,Autobahn,15,50,2.2006
+e10,Autobahn,16,50,2.2005
+e10,Autobahn,17,50,2.2007
+e10,Autobahn,18,50,2.2002
+e10,Autobahn,19,50,2.2004
+e10,Autobahn,20,50,2.2008
+e10,Autobahn,21,50,2.2015
+e10,Autobahn,22,50,2.2028
+e10,Autobahn,23,50,2.2158
+e10,not Autobahn,0,1919,1.7185
+e10,not Autobahn,1,1919,1.7197
+e10,not Autobahn,2,1919,1.7197
+e10,not Autobahn,3,1919,1.7198
+e10,not Autobahn,4,1919,1.7198
+e10,not Autobahn,5,1919,1.7291
+e10,not Autobahn,6,1919,1.7371
+e10,not Autobahn,7,1919,1.786
+e10,not Autobahn,8,1919,1.7509
+e10,not Autobahn,9,1919,1.7432
+e10,not Autobahn,10,1919,1.741
+e10,not Autobahn,11,1919,1.7101
+e10,not Autobahn,12,1919,1.7302
+e10,not Autobahn,13,1919,1.7277
+e10,not Autobahn,14,1919,1.7148
+e10,not Autobahn,15,1919,1.7197
+e10,not Autobahn,16,1919,1.7092
+e10,not Autobahn,17,1919,1.7035
+e10,not Autobahn,18,1919,1.7023
+e10,not Autobahn,19,1919,1.7023
+e10,not Autobahn,20,1919,1.7043
+e10,not Autobahn,21,1919,1.6947
+e10,not Autobahn,22,1919,1.7024
+e10,not Autobahn,23,1919,1.7173
