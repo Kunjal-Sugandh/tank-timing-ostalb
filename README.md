@@ -65,6 +65,7 @@ _Filled in after running the notebooks on the real data (see [`reports/findings.
 | Question | Result |
 |---|---|
 | Data loaded (step 3) | 439.7 million price changes, 38 GB CSV → 1.96 GB Delta |
+| Data cleaned (step 4) | 663 million clean fuel prices, only 0.001 % invalid; 161.9 million hourly prices |
 | Cheapest / most expensive hour in BW | _ / _ |
 | Aalen area vs. rest of BW | _ ct/L |
 | Autobahn premium | _ ct/L |
