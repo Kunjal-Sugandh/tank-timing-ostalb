@@ -4,7 +4,8 @@ A big data analysis of German fuel prices with **PySpark and Spark SQL on Databr
 using every price change at every German petrol station in 2023 – 2025 (Tankerkönig, E10 and Diesel).
 It answers a practical question for a commuter on the **Aalen – Ulm** route: *where and when should I refuel?*
 
-> **Headline:** _after the run on real data: "Refuelling Diesel at the right hour and station on the Aalen – Ulm route saves about X € per year."_
+> **Headline:** an Aalen – Ulm commuter who refuels in the evening instead of at 7:00 on the way to work saves **about 200 € per year**
+> (1,850 L, test year 2025). Choosing the cheapest station on the route adds about 140 € more. A machine learning model adds only 15 € on top of the simple rule "refuel at 21:00".
 
 ![Dashboard](reports/figures/dashboard_1.png)
 
@@ -72,7 +73,7 @@ _Filled in after running the notebooks on the real data (see [`reports/findings.
 | Aalen – Ulm commuter: refuel on the way home (17–19 h) instead of to work (6–8 h) | 6.9 ct/L cheaper, about 127 € per year |
 | Price change at the start of BW school holidays (vs. other states) | no effect: Diesel −0.01 ± 0.09 ct/L, E10 −0.07 ± 0.13 ct/L |
 | Rockets and feathers: rises vs. falls passed on after 1 day | Diesel 31 % vs. 26 %, E10 19 % vs. 24 %: no significant asymmetry (p = 0.89 / 0.37) |
-| Model vs. best fixed hour, € per year | _ € |
+| Cheapest hour model (2025 test year) vs. best fixed hour 21:00 / vs. 7:00 | +15 € / +217 € per year; picks the cheapest hour (±0.5 ct) on 64 % of days |
 
 ## Run it yourself
 

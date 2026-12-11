@@ -125,3 +125,33 @@ Daily BW average price vs. Brent crude in € per litre, 2023 – 2025, 728 days
 - Caveat: daily averages over all stations. Studies that found rockets and feathers often used weekly data,
   older periods or single stations, so this does not prove there is never any asymmetry.
 ## Cheapest hour model (step 9)
+
+Stations on the Aalen – Ulm route, hours 6:00 – 21:00. HistGradientBoosting predicts every hour's price relative to
+the day's average; the model picks the hour with the lowest prediction. Train 2023 – 2024, **test 2025** (29,976
+station-days, never seen in training). "Hit" = the chosen hour is within 0.5 ct of the day's cheapest hour.
+
+| Strategy | Hit rate | ct/L vs. day average | ct/L more than the cheapest hour |
+|---|---|---|---|
+| **Model** | **64 %** | **−3.29** | **0.75** |
+| Station's usual cheapest hour | 47 % | −2.86 | 1.18 |
+| Yesterday's cheapest hour | 50 % | −2.52 | 1.52 |
+| Best fixed hour (21:00, learned on 2023 – 24) | 39 % | −2.49 | 1.55 |
+| Morning commute 7:00 | 7 % | +8.46 | 12.50 |
+
+**€ per year for the commuter (1,848 L/year):**
+
+| Comparison | € per year |
+|---|---|
+| Model vs. refuelling at 7:00 on the way to work | **217 €** |
+| Best fixed hour 21:00 vs. 7:00 | 202 € |
+| Model vs. a random hour | 61 € |
+| Perfect knowledge vs. a random hour (upper limit) | 75 € |
+| Model vs. best fixed hour 21:00 | 15 € |
+| Cheapest station vs. average route station (Diesel / E10) | 140 € / 149 € |
+
+- **The big win is avoiding the morning:** 7:00 is the most expensive hour on almost every day.
+- The model gets 61 of the 75 € that perfect knowledge would give (81 %), but the simple rule "refuel at 21:00"
+  already gets 46 €. **The ML model adds only about 15 € per year**: an honest result, a simple rule is almost as good.
+- The model mostly picks 21:00, but also 11:00 (Diesel) and 19:00 – 20:00 on some days.
+- Station choice (about 8 ct/L, 140 € per year) is worth more than hour choice compared with a random hour (61 €);
+  only compared with the 7:00 habit is the hour the bigger lever.
