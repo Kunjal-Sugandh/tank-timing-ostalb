@@ -71,7 +71,7 @@ _Filled in after running the notebooks on the real data (see [`reports/findings.
 | Autobahn premium | +45.8 ct/L Diesel, +48.4 ct/L E10 |
 | Aalen – Ulm commuter: refuel on the way home (17–19 h) instead of to work (6–8 h) | 6.9 ct/L cheaper, about 127 € per year |
 | Price change at the start of BW school holidays (vs. other states) | no effect: Diesel −0.01 ± 0.09 ct/L, E10 −0.07 ± 0.13 ct/L |
-| Rockets and feathers: rises vs. falls passed on after 1 day | _ vs. _ |
+| Rockets and feathers: rises vs. falls passed on after 1 day | Diesel 31 % vs. 26 %, E10 19 % vs. 24 %: no significant asymmetry (p = 0.89 / 0.37) |
 | Model vs. best fixed hour, € per year | _ € |
 
 ## Run it yourself

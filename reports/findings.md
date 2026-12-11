@@ -98,4 +98,30 @@ before. "vs. other states" = BW minus the other states (difference-in-difference
 - Caveat: only 3 summer holidays, and some other states are on holiday at the same time, which makes the
   comparison weaker.
 ## Rockets and feathers (step 8)
+
+Daily BW average price vs. Brent crude in € per litre, 2023 – 2025, 728 days. Asymmetric error-correction model
+(Engle-Granger), Newey-West standard errors (notebook `08_rockets_feathers`).
+"Passed on" = how many cent of a 1 cent change of the oil price have reached the pump after k days.
+
+| Days after the oil price change | Diesel: rise | Diesel: fall | E10: rise | E10: fall |
+|---|---|---|---|---|
+| 0 (same day) | 0.00 | 0.00 | 0.02 | −0.02 |
+| 1 | 0.31 | 0.26 | 0.19 | 0.24 |
+| 2 | 0.58 | 0.47 | 0.40 | 0.43 |
+| 5 | **0.65** | **0.67** | **0.42** | **0.58** |
+
+| Model | Fuel | Sum rises | Sum falls | p-value (rises = falls) | Error correction γ | R² |
+|---|---|---|---|---|---|---|
+| ECM | Diesel | 0.649 | 0.673 | 0.89 | −0.013 | 0.32 |
+| ECM | E10 | 0.424 | 0.580 | 0.37 | −0.015 | 0.27 |
+| Simple | Diesel | 0.838 | 0.784 | 0.80 | – | 0.30 |
+| Simple | E10 | 0.545 | 0.659 | 0.56 | – | 0.25 |
+
+- **No rockets and feathers in BW 2023 – 2025.** Oil price rises and falls reach the pump at the same speed:
+  the difference is small and far from significant in both models (p = 0.37 to 0.89).
+- Diesel reacts faster than E10: about 2/3 of an oil price change is at the pump after 5 days, for E10 about half.
+- Day 0 is about zero, probably because Brent is priced through the day and stations react the next day.
+- γ ≈ −0.013: about 1.3 % of the gap to the long-run price is closed per day, so the rest comes slowly.
+- Caveat: daily averages over all stations. Studies that found rockets and feathers often used weekly data,
+  older periods or single stations, so this does not prove there is never any asymmetry.
 ## Cheapest hour model (step 9)
