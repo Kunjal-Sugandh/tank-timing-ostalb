@@ -1,5 +1,18 @@
 # Tableau Public dashboard: design
 
+**Live version:** [Tank-TimingOstalb-WhentorefuelinBaden-Wuerttemberg/Dashboard1](https://public.tableau.com/app/profile/kunjal.sugandh/viz/Tank-TimingOstalb-WhentorefuelinBaden-Wuerttemberg/Dashboard1)
+
+What was published (one dashboard, 1200 x 1150 px, built in Tableau Public web authoring):
+
+| Sheet | Data | Chart |
+|---|---|---|
+| When is fuel cheap? | `heatmap_hour_weekday` | heatmap, columns = hour, rows = fuel x weekday, colour = ct/L vs. the day's average (red = expensive) |
+| Where? Diesel stations Aalen – Ulm | `route_map` (fuel = Diesel) | map, colour = average price 2025, tooltip = station, city, brand, Autobahn, cheapest hour |
+| Which strategy wins? | `model_results` | bars = ct/L vs. the day's average per refuel strategy, colour = hit rate % |
+
+The plan below was the first, bigger design. The published version keeps the three questions
+(when, where, which rule) and leaves out the Brent and holiday views, which are in the README charts instead.
+
 **Title:** Tank-Timing Ostalb: When to refuel in Baden-Württemberg
 **Data:** the CSVs in `exports/` (download with
 `databricks fs cp -r --overwrite dbfs:/Volumes/workspace/tank_timing/raw/exports exports`).

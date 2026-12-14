@@ -9,6 +9,8 @@ It answers a practical question for a commuter on the **Aalen – Ulm** route: *
 
 ![Average fuel price by hour of the day in BW](reports/figures/price_by_hour.png)
 
+📊 **Interactive dashboard:** [Tank-Timing Ostalb on Tableau Public](https://public.tableau.com/app/profile/kunjal.sugandh/viz/Tank-TimingOstalb-WhentorefuelinBaden-Wuerttemberg/Dashboard1) (hour x weekday heatmap, station map of the Aalen – Ulm route, refuel strategies compared).
+
 ## How it works
 
 ```
